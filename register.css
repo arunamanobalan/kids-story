@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1,h2,a{
+    margin: 20px;
+    text-align: center;
+    
+}
+form{
+    width: 50%;
+    margin-left: 400px;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding: 10px;
+    border: 2px solid rgb(80, 216, 26);
+    background-color: aliceblue;
+    display: block;
+}
+label{
+    display: block;
+    padding: 5px;
+}
+.button:hover{
+    transform: scale(1.05);
+    background-color: aquamarine;
+    padding: 2px;
+    border: 2px solid red;
+    border-radius: 20%;
+}
